@@ -1,0 +1,7 @@
+body{margin:0;font-family:Arial;background:#000;color:white;text-align:center;}
+.section{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:20px;}
+h1{font-size:2rem;}
+button{padding:12px 20px;border:none;border-radius:20px;background:pink;font-size:16px;}
+.gallery img{width:100%;border-radius:12px;margin-bottom:10px;}
+.heart{position:fixed;bottom:0;font-size:20px;animation:float 4s linear infinite;}
+@keyframes float{to{transform:translateY(-100vh);opacity:0}}
